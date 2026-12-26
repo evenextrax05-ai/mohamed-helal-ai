@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohamed Mostafa Helal | AI &amp; Deep Learning Engineer</title>
+<meta name="description" content="Portfolio of Mohamed Mostafa Helal, AI and Deep Learning Engineer in Egypt: LLMs, agentic AI, RAG and real-time computer vision.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://evenextrax05-ai.github.io/mohamed-helal-ai/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mohamed Mostafa Helal | AI &amp; Deep Learning Engineer">
+<meta property="og:description" content="LLMs, agentic AI and computer vision. Projects, experience and contact.">
+<meta property="og:url" content="https://evenextrax05-ai.github.io/mohamed-helal-ai/">
+<!-- GOOGLE_VERIFICATION -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%237c3aed'/%3E%3Cpath d='M8 38q8-12 16 0t16 0t16 0' stroke='%2322d3ee' stroke-width='6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070720;--ink:#f4f3ff;--muted:#b9b6e3;--card:rgba(255,255,255,.055);--line:rgba(255,255,255,.12);--v:#8b5cf6;--c:#22d3ee;--p:#f472b6;--a:#fbbf24;--g:#34d399;--grad:linear-gradient(100deg,#22d3ee,#8b5cf6,#f472b6,#fbbf24,#34d399,#22d3ee)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3,.num{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.15}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--a);outline-offset:3px}
+.wrap{width:min(1120px,92%);margin:0 auto;position:relative;z-index:2}
+.grad{background:var(--grad);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:slide 7s linear infinite}
+@keyframes slide{to{background-position:300% 0}}
+#progress{position:fixed;inset:0 auto auto 0;height:4px;width:100%;transform-origin:left;transform:scaleX(0);background:var(--grad);z-index:60}
+#glow{position:fixed;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(139,92,246,.22),transparent 65%);pointer-events:none;left:0;top:0;transform:translate(-500px,-500px);z-index:1}
+.aurora{position:fixed;inset:0;overflow:hidden;z-index:0;pointer-events:none}
+.aurora i{position:absolute;width:52vmax;height:52vmax;border-radius:50%;filter:blur(90px);opacity:.28;animation:drift 18s ease-in-out infinite alternate}
+.aurora i:nth-child(1){background:#7c3aed;top:-18vmax;left:-14vmax}
+.aurora i:nth-child(2){background:#06b6d4;top:30%;right:-22vmax;animation-duration:23s}
+.aurora i:nth-child(3){background:#db2777;bottom:-24vmax;left:18%;animation-duration:27s}
+@keyframes drift{to{transform:translate(12vmax,9vmax) scale(1.25)}}
+nav{position:fixed;top:0;width:100%;z-index:50;backdrop-filter:blur(14px);background:rgba(7,7,32,.6);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px}
+.logo{font:700 1.15rem "Space Grotesk",sans-serif}
+.links{display:flex;gap:20px;font-size:.92rem;color:var(--muted)}
+.links a:hover,.links a.on{color:var(--ink);text-shadow:0 0 14px var(--c)}
+.toggle{background:var(--card);color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:5px 12px;cursor:pointer;font:inherit;font-size:.8rem}
+header{position:relative;min-height:100svh;display:flex;align-items:center;padding:110px 0 190px;overflow:hidden}
+main,footer{overflow:hidden}
+#net{position:absolute;inset:0;width:100%;height:100%;z-index:1}
+.hero{display:grid;grid-template-columns:1.35fr 1fr;gap:30px;align-items:center}
+.pill{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:6px 14px;font-size:.85rem}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--g);animation:ping 1.6s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(52,211,153,.7)}100%{box-shadow:0 0 0 12px rgba(52,211,153,0)}}
+h1{font-size:clamp(2.6rem,7.4vw,5.4rem);margin:18px 0 12px;letter-spacing:-.02em}
+h1 span{display:block}
+h1 .ch{display:inline-block;animation:drop .7s cubic-bezier(.2,1.6,.4,1) both}
+@keyframes drop{from{opacity:0;transform:translateY(-60px) rotate(-25deg)}}
+.type{font:500 clamp(1.1rem,2.6vw,1.6rem) "Space Grotesk",sans-serif;min-height:1.6em;color:var(--c)}
+.type::after{content:"▍";animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.lead{color:var(--muted);max-width:56ch;margin:14px 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{position:relative;overflow:hidden;border:0;cursor:pointer;border-radius:14px;padding:13px 22px;font:700 .95rem Inter,sans-serif;color:#0b0b24;background:var(--grad);background-size:300% 100%;animation:slide 6s linear infinite;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 34px rgba(139,92,246,.55)}
+.btn.ghost{background:var(--card);color:var(--ink);border:1px solid var(--line);animation:none}
+.btn:disabled{opacity:.55;cursor:wait}
+.orbit{position:relative;aspect-ratio:1;width:100%;max-width:400px;margin:auto}
+.blob{position:absolute;inset:22%;background:var(--grad);background-size:300% 300%;border-radius:42% 58% 63% 37%/45% 40% 60% 55%;animation:morph 9s ease-in-out infinite,slide 8s linear infinite;display:grid;place-items:center;box-shadow:0 0 80px rgba(139,92,246,.55)}
+.blob b{font:700 clamp(2.4rem,6vw,3.8rem) "Space Grotesk",sans-serif;color:#0b0b24}
+@keyframes morph{33%{border-radius:70% 30% 46% 54%/30% 60% 40% 70%}66%{border-radius:30% 70% 70% 30%/62% 33% 67% 38%}}
+.ring{position:absolute;inset:6%;border:1px dashed var(--line);border-radius:50%;animation:spin 26s linear infinite}
+.ring.r2{inset:-4%;animation-duration:40s;animation-direction:reverse}
+.ring span{position:absolute;left:50%;top:50%;width:0;height:0;transform:rotate(var(--r)) translateY(calc(var(--d) * -1))}
+.ring em{position:absolute;font-style:normal;font-size:.8rem;font-weight:700;white-space:nowrap;padding:5px 11px;border-radius:99px;background:#15143a;border:1px solid var(--k);color:var(--k);translate:-50% -50%}
+@keyframes spin{to{transform:rotate(360deg)}}
+/* keep the orbit labels upright while the rings turn */
+.ring em{transform:rotate(calc(-1 * var(--r)));animation:upright 26s linear infinite}
+.ring.r2 em{animation:upright 40s linear infinite reverse}
+@keyframes upright{to{rotate:-360deg}}
+.waves{position:absolute;left:0;bottom:-2px;width:100%;height:170px;z-index:1;pointer-events:none;mask-image:linear-gradient(#000 55%,transparent)}
+.waves use{animation:wave 12s linear infinite}
+.waves use:nth-child(1){animation-duration:19s}
+.waves use:nth-child(2){animation-duration:14s;animation-direction:reverse}
+.waves use:nth-child(4){animation-duration:8s}
+@keyframes wave{from{transform:translateX(-1200px)}to{transform:translateX(0)}}
+.divider{display:block;width:100%;height:90px;position:relative;z-index:1}
+.divider path{fill:none;stroke-width:2.5;animation:wave 9s linear infinite}
+.divider path:nth-child(2){animation-duration:14s;animation-direction:reverse;opacity:.6}
+.divider path:nth-child(3){animation-duration:22s;opacity:.35}
+section{padding:70px 0;position:relative}
+h2{font-size:clamp(1.9rem,4.5vw,3rem);margin-bottom:8px}
+.sub{color:var(--muted);margin-bottom:34px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;position:relative;overflow:hidden}
+.tilt{transition:transform .18s ease-out,border-color .3s;transform-style:preserve-3d}
+.tilt::before{content:"";position:absolute;inset:0;background:radial-gradient(260px circle at var(--mx,50%) var(--my,-40%),rgba(255,255,255,.14),transparent 60%);pointer-events:none}
+.tilt:hover{border-color:var(--k,var(--v))}
+.num{font-size:2.7rem;font-weight:700;color:var(--k)}
+.stat p{color:var(--muted);font-size:.9rem}
+.bars{margin-top:26px}
+.bar{display:grid;grid-template-columns:150px 1fr 70px;gap:12px;align-items:center;margin:12px 0;font-size:.92rem}
+.track{height:18px;background:rgba(255,255,255,.07);border-radius:99px;overflow:hidden}
+.fill{height:100%;width:0;border-radius:99px;background:var(--k);transition:width 1.6s cubic-bezier(.2,.8,.2,1);position:relative;overflow:hidden}
+.fill::after,.shine::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.55),transparent 70%);animation:shine 2.4s infinite}
+@keyframes shine{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+.line{position:relative;padding-left:38px}
+.line::before,#grow{content:"";position:absolute;left:9px;top:0;width:3px;height:100%;background:var(--line);border-radius:3px}
+#grow{background:linear-gradient(var(--c),var(--v),var(--p),var(--a),var(--g));transform-origin:top;transform:scaleY(0)}
+.job{margin-bottom:22px}
+.job::before{content:"";position:absolute;left:-36px;top:28px;width:17px;height:17px;border-radius:50%;background:var(--k);box-shadow:0 0 0 6px var(--bg),0 0 22px var(--k)}
+.line .card{overflow:visible}
+.when{color:var(--k);font-weight:700;font-size:.85rem}
+.job h4,.job .org{color:var(--muted);font-weight:500;margin-bottom:8px}
+.job ul{padding-left:18px;color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:8px 16px;cursor:pointer;font:inherit;font-size:.88rem;transition:.25s}
+.chip.on,.chip:hover{background:var(--grad);color:#0b0b24;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:18px}
+.proj{animation:pop .5s ease both}
+@keyframes pop{from{opacity:0;scale:.85}}
+.proj .ico{font-size:2rem;display:inline-block;animation:float 3.5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-9px) rotate(8deg)}}
+.proj h3{margin:10px 0 8px;font-size:1.2rem}
+.proj p{color:var(--muted);font-size:.93rem}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.tags span{font-size:.75rem;border:1px solid var(--line);border-radius:99px;padding:3px 10px;color:var(--k)}
+.proj a{display:inline-block;margin-top:14px;font-weight:700;color:var(--k)}
+.marq{overflow:hidden;margin:12px 0;mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.marq div{display:flex;gap:12px;width:max-content;animation:marq 34s linear infinite}
+.marq:nth-of-type(even) div{animation-direction:reverse;animation-duration:42s}
+.marq:hover div{animation-play-state:paused}
+.marq span{white-space:nowrap;padding:11px 20px;border-radius:14px;background:var(--card);border:1px solid var(--line);border-bottom:3px solid var(--k);font-weight:500}
+@keyframes marq{to{transform:translateX(-50%)}}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:24px;align-items:start}
+.social{display:grid;gap:12px}
+.social a{display:flex;justify-content:space-between;gap:10px;transition:transform .2s;padding:17px 20px;overflow-wrap:anywhere}
+.social a:hover{transform:translateX(8px);border-color:var(--c)}
+form{display:grid;gap:12px}
+input,textarea{width:100%;background:rgba(0,0,0,.28);border:1px solid var(--line);color:var(--ink);border-radius:12px;padding:13px;font:inherit}
+input:focus,textarea:focus{outline:0;border-color:var(--c);box-shadow:0 0 0 4px rgba(34,211,238,.18)}
+textarea{min-height:130px;resize:vertical}
+.hp{position:absolute;left:-9999px}
+#status{min-height:1.5em;font-weight:700}
+.wavebox{text-align:center;margin-top:28px}
+#waveBtn span{display:inline-block;animation:hand 1.8s ease-in-out infinite;transform-origin:70% 80%}
+@keyframes hand{10%,30%{transform:rotate(18deg)}20%,40%{transform:rotate(-12deg)}50%{transform:none}}
+footer{position:relative;padding:190px 0 30px;text-align:center;color:var(--muted);font-size:.88rem}
+footer .waves{top:0;bottom:auto;transform:none}
+.bit{position:fixed;top:0;left:0;width:10px;height:14px;z-index:70;pointer-events:none;border-radius:2px}
+.js .rv{opacity:0;transform:translateY(46px) scale(.97);transition:opacity .8s,transform .8s cubic-bezier(.2,1.3,.4,1)}
+.js .rv.in{opacity:1;transform:none}
+body.still *,body.still *::before,body.still *::after{animation:none!important;transition:none!important}
+body.still .rv{opacity:1;transform:none}
+@media(max-width:860px){
+ .hero,.contact,.two{grid-template-columns:1fr}
+ .orbit{max-width:290px}
+ .links{display:none}
+ .bar{grid-template-columns:110px 1fr 62px}
+ .grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div id="progress"></div><div id="glow"></div>
+<div class="aurora"><i></i><i></i><i></i></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<path id="wv" d="M0 80 Q150 20 300 80 T600 80 T900 80 T1200 80 T1500 80 T1800 80 T2100 80 T2400 80 V180 H0Z"/>
+</defs></svg>
+
+<nav><div class="wrap">
+ <a class="logo grad" href="#top">MMH</a>
+ <div class="links"><a href="#impact">Impact</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
+ <button class="toggle" id="motion" type="button">Motion: on</button>
+</div></nav>
+
+<header id="top">
+ <canvas id="net" aria-hidden="true"></canvas>
+ <div class="wrap hero">
+  <div>
+   <div class="pill"><i class="dot"></i> 6th of October, Giza, Egypt · 2+ years in AI</div>
+   <h1 aria-label="Mohamed Mostafa Helal"><span id="first">Mohamed</span><span id="last">Mostafa Helal</span></h1>
+   <div class="type" id="type">AI &amp; Deep Learning Engineer</div>
+   <p class="lead">I build language models, agents and computer vision systems. Lead AI Engineer on AitroniX 1s, a 2.6B-parameter Arabic/English agentic model.</p>
+   <div class="btns"><a class="btn" href="#projects">See my work</a><a class="btn ghost" href="#contact">Get in touch</a></div>
+  </div>
+  <div class="orbit" aria-hidden="true">
+   <div class="ring r2" id="r2"></div><div class="ring" id="r1"></div>
+   <div class="blob"><b>AI</b></div>
+  </div>
+ </div>
+ <svg class="waves" viewBox="0 0 1200 180" preserveAspectRatio="none" aria-hidden="true">
+  <use href="#wv" y="-30" fill="rgba(139,92,246,.35)"/><use href="#wv" y="0" fill="rgba(34,211,238,.28)"/><use href="#wv" y="28" fill="rgba(244,114,182,.3)"/><use href="#wv" y="62" fill="#070720"/>
+ </svg>
+</header>
+
+<main>
+<section id="impact"><div class="wrap">
+ <h2 class="rv">Numbers that <span class="grad">move</span></h2>
+ <p class="sub rv">Measured results from real work.</p>
+ <div class="stats">
+  <div class="card stat tilt rv" style="--k:var(--c)"><div class="num" data-to="68.75" data-dec="2" data-suf="%">68.75%</div><p>BFCL v4 score of AitroniX 1s</p></div>
+  <div class="card stat tilt rv" style="--k:var(--p)"><div class="num" data-to="30" data-suf="+">30+</div><p>FPS end-to-end face recognition</p></div>
+  <div class="card stat tilt rv" style="--k:var(--a)"><div class="num" data-to="11" data-suf="+">11+</div><p>Concurrent RTSP camera feeds</p></div>
+  <div class="card stat tilt rv" style="--k:var(--g)"><div class="num" data-to="22" data-suf="%">22%</div><p>Lower forecasting error (MAPE)</p></div>
+  <div class="card stat tilt rv" style="--k:var(--v)"><div class="num" data-to="3.64" data-dec="2">3.64</div><p>GPA out of 4.0, with honors</p></div>
+ </div>
+ <div class="card bars rv">
+  <h3>BFCL v4 strict AST accuracy (400 problems)</h3>
+  <div class="bar"><b>AitroniX 1s (~2.6B)</b><div class="track"><div class="fill" data-w="68.75" style="--k:var(--grad)"></div></div><b>68.75%</b></div>
+  <div class="bar"><span>Qwen3.5-9B</span><div class="track"><div class="fill" data-w="60.13" style="--k:var(--v)"></div></div><span>60.13%</span></div>
+  <div class="bar"><span>Gemma-4-8B</span><div class="track"><div class="fill" data-w="48.39" style="--k:#64748b"></div></div><span>48.39%</span></div>
+ </div>
+</div></section>
+
+<svg class="divider" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true"></svg>
+
+<section id="experience"><div class="wrap">
+ <h2 class="rv">Where I <span class="grad">build</span></h2>
+ <p class="sub rv">Professional experience.</p>
+ <div class="line" id="line"><i id="grow"></i>
+  <article class="job rv" style="--k:var(--c);position:relative"><div class="card tilt-off"><div class="when">2026 – Present</div><h3>Lead AI &amp; Computer Vision Engineer</h3><div class="org">Aitronix</div><ul>
+   <li>Led fine-tuning and release of AitroniX 1s (~2.6B parameters, 128K context) with 100% valid tool syntax.</li>
+   <li>Compressed it to a ~1.56 GB Q4_K_M GGUF for private on-device inference; production serving with vLLM and SGLang.</li>
+   <li>Built a YuNet + SFace face recognition engine: ~2.5 ms detection per frame, 30+ FPS end to end.</li>
+   <li>Engineered multi-camera RTSP and YOLO analytics for surveillance and traffic monitoring.</li></ul></div></article>
+  <article class="job rv" style="--k:var(--v);position:relative"><div class="card"><div class="when">Nov 2026 – Present</div><h3>AI Instructor (Part-Time)</h3><div class="org">North Academy</div><ul><li>Teaching AI courses.</li></ul></div></article>
+  <article class="job rv" style="--k:var(--p);position:relative"><div class="card"><div class="when">Apr 2026 – Present</div><h3>CTO &amp; Co-Founder</h3><div class="org">Fixi (Startup)</div><ul>
+   <li>Co-founded a web platform connecting customers with phone repair technicians; lead its technical direction.</li>
+   <li>Customers submit repair requests; technicians answer with competing offers on parts and warranty.</li></ul></div></article>
+  <article class="job rv" style="--k:var(--a);position:relative"><div class="card"><div class="when">Mar 2026 – Apr 2026</div><h3>Lead Full-Stack Developer, Mutatawi' Rasmi Platform</h3><div class="org">Drug Control &amp; Addiction Prevention Fund</div><ul>
+   <li>Built the full application from scratch: responsive UI, backend and database.</li>
+   <li>Delivered regional risk visualizations and hotspot maps across Egyptian governorates.</li>
+   <li>Added leaderboards, mission tracking and milestone rewards for volunteers.</li></ul></div></article>
+  <article class="job rv" style="--k:var(--g);position:relative"><div class="card"><div class="when">Jul 2024 – Oct 2024</div><h3>AI &amp; Data Science Resident Intern</h3><div class="org">Samsung Innovation Campus</div><ul>
+   <li>Cut forecasting error from 8.3% to 6.5% MAPE with XGBoost, Random Forest and SARIMA.</li>
+   <li>Engineered 15 features for financial forecasting; built Plotly and Seaborn attrition dashboards.</li></ul></div></article>
+ </div>
+</div></section>
+
+<svg class="divider" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true"></svg>
+
+<section id="projects"><div class="wrap">
+ <h2 class="rv">Selected <span class="grad">projects</span></h2>
+ <p class="sub rv">Pick a topic.</p>
+ <div class="filters rv" id="filters"></div>
+ <div class="grid" id="grid"></div>
+</div></section>
+
+<svg class="divider" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true"></svg>
+
+<section id="skills">
+ <div class="wrap"><h2 class="rv">My <span class="grad">toolbox</span></h2><p class="sub rv">Hover to pause.</p></div>
+ <div id="marquees"></div>
+ <div class="wrap"><p class="sub" style="text-align:center;margin:22px 0 0">Team Leadership · Mentorship · Problem Solving · Critical Thinking · Performance Optimization<br>Arabic (native) · English (professional)</p></div>
+</section>
+
+<svg class="divider" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true"></svg>
+
+<section id="education"><div class="wrap">
+ <h2 class="rv">Learning &amp; <span class="grad">certificates</span></h2>
+ <p class="sub rv">Education.</p>
+ <div class="two">
+  <div class="card tilt rv" style="--k:var(--c)"><div class="when" style="color:var(--c)">2022 – 2026</div><h3>B.Sc. Computer Science, Artificial Intelligence</h3><p class="sub" style="margin:8px 0 0">Misr University for Science and Technology (MUST)<br>GPA 3.64 / 4.0, Excellent with Honors<br>Graduation project: Integrated AI Ecosystem for Arabian Horses (Excellent)</p></div>
+  <div class="card tilt rv" style="--k:var(--a)"><h3>🏅 Certifications</h3><ul style="padding:12px 0 0 18px;color:var(--muted)"><li>Certified Professional in AI &amp; Data Science, Samsung Innovation Campus (Samsung Electronics &amp; MCIT), 2024</li><li>Deep Learning &amp; Computer Vision Specialization</li><li>Machine Learning &amp; Advanced Statistical Modeling</li></ul></div>
+ </div>
+</div></section>
+
+<svg class="divider" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true"></svg>
+
+<section id="contact"><div class="wrap">
+ <h2 class="rv">Let's <span class="grad">talk</span></h2>
+ <p class="sub rv">Send a message or find me online.</p>
+ <div class="contact">
+  <div class="social rv">
+   <a class="card" href="mailto:mohamed200031921@gmail.com"><b>Email</b><span>mohamed200031921@gmail.com</span></a>
+   <a class="card" href="https://www.linkedin.com/in/mohamed-mostafa-454b70271" target="_blank" rel="noopener"><b>LinkedIn</b><span>mohamed-mostafa ↗</span></a>
+   <a class="card" href="https://github.com/DarkStrox" target="_blank" rel="noopener"><b>GitHub</b><span>DarkStrox ↗</span></a>
+   <a class="card" href="https://huggingface.co/DarkStrox" target="_blank" rel="noopener"><b>Hugging Face</b><span>DarkStrox ↗</span></a>
+  </div>
+  <div class="card rv">
+   <form id="form">
+    <input name="name" placeholder="Your name" aria-label="Your name" required maxlength="100" autocomplete="name">
+    <input name="email" type="email" placeholder="Your email" aria-label="Your email" required maxlength="200" autocomplete="email">
+    <textarea name="message" placeholder="Your message" aria-label="Your message" required maxlength="2000"></textarea>
+    <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button class="btn" type="submit">Send message 🚀</button>
+    <div id="status" role="status" aria-live="polite"></div>
+   </form>
+  </div>
+ </div>
+ <div class="wavebox rv">
+  <button class="btn ghost" id="waveBtn" type="button"><span>👋</span> Send me a wave</button>
+  <p class="sub" style="margin:12px 0 0"><b id="waves">…</b> waves · <b id="visits">…</b> visits</p>
+ </div>
+</div></section>
+</main>
+
+<footer>
+ <svg class="waves" viewBox="0 0 1200 180" preserveAspectRatio="none" aria-hidden="true">
+  <use href="#wv" y="-20" fill="rgba(34,211,238,.18)"/><use href="#wv" y="6" fill="rgba(139,92,246,.22)"/><use href="#wv" y="30" fill="rgba(244,114,182,.16)"/>
+ </svg>
+ <div class="wrap">© <span id="year"></span> Mohamed Mostafa Helal · Built with waves and Supabase</div>
+</footer>
+
+<script>
+const SUPABASE_URL = "https://nlcaytmkewedyfpugejj.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_aDaBzZb4YQV89JNYEFB3YQ_304BuWlP";
+const TABLE = "cv_messages", EVENTS = "cv_events", STATS = "cv_stats";
+
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const COLORS = ["#22d3ee", "#8b5cf6", "#f472b6", "#fbbf24", "#34d399"];
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
+document.documentElement.classList.add("js");
+$("#year").textContent = new Date().getFullYear();
+
+/* motion switch: follows the system setting until the visitor chooses */
+let saved = null; try { saved = localStorage.getItem("motion"); } catch {}
+let still = saved ? saved === "off" : matchMedia("(prefers-reduced-motion: reduce)").matches;
+function applyMotion() {
+  document.body.classList.toggle("still", still);
+  $("#motion").textContent = "Motion: " + (still ? "off" : "on");
+}
+$("#motion").onclick = () => { still = !still; try { localStorage.setItem("motion", still ? "off" : "on"); } catch {} applyMotion(); if (!still) requestAnimationFrame(draw); };
+
+/* falling letters */
+let n = 0;
+for (const id of ["first", "last"]) {
+  const box = $("#" + id), words = box.textContent.split(" "); box.textContent = "";
+  words.forEach((w, i) => {
+    const wrap = el("i"); wrap.style.cssText = "font-style:normal;white-space:nowrap";
+    for (const ch of w) {
+      const s = el("i", "ch grad", ch); s.style.fontStyle = "normal";
+      s.style.animation = `drop .7s cubic-bezier(.2,1.6,.4,1) ${n++ * .06}s both, slide 7s linear infinite`;
+      wrap.append(s);
+    }
+    box.append(wrap, i < words.length - 1 ? " " : "");
+  });
+}
+
+/* typing */
+const roles = ["AI & Deep Learning Engineer", "LLM Fine-Tuning", "Agentic AI Builder", "Computer Vision Engineer", "CTO & Co-Founder at Fixi", "AI Instructor"];
+let role = 0, pos = roles[0].length, dir = -1;
+(function type() {
+  let wait = 55;
+  if (!still) {
+    pos += dir;
+    $("#type").textContent = roles[role].slice(0, pos);
+    if (pos <= 0) { dir = 1; role = (role + 1) % roles.length; }
+    else if (pos >= roles[role].length) { dir = -1; wait = 1600; }
+  }
+  setTimeout(type, wait);
+})();
+
+/* orbit chips */
+[["#r1", ["LLMs", "RAG", "YOLO", "Agents"], "min(150px,33vw)"], ["#r2", ["PyTorch", "vLLM", "n8n", "Supabase", "OpenCV"], "min(216px,41vw)"]].forEach(([id, names, d], k) => {
+  names.forEach((name, i) => {
+    const s = el("span"), e = el("em", "", name);
+    s.style.setProperty("--r", (360 / names.length) * i + "deg");
+    s.style.setProperty("--d", d);
+    e.style.setProperty("--k", COLORS[(i + k * 2) % 5]);
+    s.append(e); $(id).append(s);
+  });
+});
+
+/* wave dividers */
+$$(".divider").forEach((svg, k) => {
+  [0, 1, 2].forEach(i => {
+    const p = document.createElementNS("http://www.w3.org/2000/svg", "path");
+    let d = "M0 " + (45 + i * 8);
+    d += ` q150 ${-34 + i * 6} 300 0` + " t300 0".repeat(7);
+    p.setAttribute("d", d); p.setAttribute("stroke", COLORS[(k + i) % 5]);
+    svg.append(p);
+  });
+});
+
+/* projects */
+const projects = [
+  ["🧠", "AitroniX 1s", "llm", "Arabic/English reasoning and agentic model (~2.6B) on a hybrid Convolution + Attention architecture with 128K context. BFCL v4 68.75%, ToolSandbox 77.83, IFStruct 85.49%, AIME25 51.87%.", ["LLM", "Function calling", "GGUF"], "https://huggingface.co/AitroniXAI/AitroniXAi-1s-GGUF"],
+  ["🔎", "HyperRAG", "llm", "Local hybrid RAG engine: FAISS dense search plus BM25 fused with Reciprocal Rank Fusion. Fully offline on llama.cpp, with source citations.", ["FAISS", "BM25", "llama.cpp"]],
+  ["🚦", "CamScence", "vision", "Spatial traffic analytics on 11+ live RTSP feeds: YOLO vehicle detection, tracking, speed estimation and congestion heatmaps.", ["YOLO", "RTSP", "Tracking"]],
+  ["🛡️", "Threat & Burglary Detection", "vision", "Detects theft, burglary and violence second by second with Florence-2 and CLIP, scores danger and triggers live alerts.", ["Florence-2", "CLIP", "OpenCV"]],
+  ["🎯", "Open-Vocabulary Tracking", "vision", "Detects and tracks any object described in natural language at 70+ FPS on GPU, with no retraining.", ["YOLO-World", "70+ FPS"]],
+  ["💬", "WhatsApp AI Recruiter", "apps", "Event-driven n8n pipeline into Supabase pgvector feeding a WhatsApp agent that screens and onboards applicants.", ["n8n", "pgvector", "RAG"]],
+  ["🐎", "Arabian Horses Ecosystem", "apps", "Graduation project: auctions, farm management and medical records, with ConvNeXt strain identification and price prediction. Graded Excellent.", ["React", "ASP.NET Core", "ConvNeXt"]],
+  ["📊", "NLP Benchmark, 50K Reviews", "llm", "Six architectures compared on IMDb. DistilBERT led with 91.36% accuracy. Trained on dual NVIDIA T4 GPUs.", ["DistilBERT", "PyTorch"]],
+  ["🌿", "Plant Disease & Violence Models", "vision", "38-class plant disease classifier at 95.4% accuracy, and 3D CNN + MobileNet-LSTM violence detection.", ["CNN", "95.4%"]],
+  ["🎨", "Generative & Edge Experiments", "apps", "Moondream live video Q&A, DCGAN from scratch, ComfyUI Stable Diffusion workflows and a local RAG resume assistant.", ["Diffusion", "GAN", "Ollama"]]
+];
+function tilt(card) {
+  card.onpointermove = e => {
+    const r = card.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
+    card.style.setProperty("--mx", x + "px"); card.style.setProperty("--my", y + "px");
+    if (!still && e.pointerType === "mouse") card.style.transform = `perspective(800px) rotateX(${(.5 - y / r.height) * 9}deg) rotateY(${(x / r.width - .5) * 9}deg) translateY(-4px)`;
+  };
+  card.onpointerleave = () => card.style.transform = "";
+}
+function show(cat) {
+  $("#grid").replaceChildren(...projects.filter(p => cat === "all" || p[2] === cat).map((p, i) => {
+    const [ico, title, , text, tags, url] = p;
+    const c = el("article", "card proj tilt"), t = el("div", "tags");
+    c.style.setProperty("--k", COLORS[projects.indexOf(p) % 5]);
+    c.style.animationDelay = i * .06 + "s";
+    tags.forEach(x => t.append(el("span", "", x)));
+    c.append(el("span", "ico", ico), el("h3", "", title), el("p", "", text), t);
+    if (url) { const a = el("a", "", "Open on Hugging Face ↗"); a.href = url; a.target = "_blank"; a.rel = "noopener"; c.append(a); }
+    tilt(c); return c;
+  }));
+}
+[["all", "All"], ["llm", "LLMs & NLP"], ["vision", "Computer Vision"], ["apps", "Apps & Gen AI"]].forEach(([key, label], i) => {
+  const b = el("button", "chip" + (i ? "" : " on"), label); b.type = "button";
+  b.onclick = () => { $$(".chip").forEach(c => c.classList.toggle("on", c === b)); show(key); };
+  $("#filters").append(b);
+});
+show("all");
+$$(".tilt").forEach(tilt);
+
+/* skill marquees */
+[["LLM Fine-Tuning", "Unsloth", "LoRA / QLoRA", "Function Calling", "Agentic AI", "RAG", "FAISS", "BM25", "vLLM", "SGLang", "llama.cpp", "Ollama", "Hugging Face", "Prompt Engineering", "GGUF"],
+ ["YOLOv8", "YOLO-World", "YOLO26n", "Object Tracking", "YuNet", "SFace", "Florence-2", "CLIP", "Moondream", "ConvNeXt", "MobileNet", "3D CNNs", "OpenCV", "OpenCL", "RTSP"],
+ ["Python", "PyTorch", "TensorFlow", "Keras", "Scikit-learn", "NumPy", "Pandas", "C#", "ASP.NET Core", "React.js", "JavaScript", "HTML5", "CSS3"],
+ ["Stable Diffusion", "ComfyUI", "GANs", "PostgreSQL", "pgvector", "SQL Server", "Supabase", "n8n", "Docker", "Git", "GitHub"]
+].forEach((list, k) => {
+  const m = el("div", "marq"), row = el("div");
+  [...list, ...list].forEach((name, i) => { const s = el("span", "", name); s.style.setProperty("--k", COLORS[(i % list.length + k) % 5]); s.style.marginRight = "0"; row.append(s); });
+  row.style.paddingRight = "12px";
+  m.append(row); $("#marquees").append(m);
+});
+
+/* reveal, counters, bars */
+function count(node) {
+  const to = +node.dataset.to, dec = +node.dataset.dec || 0, suf = node.dataset.suf || "", t0 = performance.now();
+  if (still) return;
+  (function step(t) {
+    const p = Math.min(1, Math.max(0, (t - t0) / 1600));
+    node.textContent = (to * (1 - Math.pow(1 - p, 3))).toFixed(dec) + suf;
+    if (p < 1) requestAnimationFrame(step);
+  })(t0);
+}
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  e.target.classList.add("in");
+  $$("[data-to]", e.target).forEach(count);
+  $$(".fill", e.target).forEach(f => f.style.width = f.dataset.w + "%");
+  io.unobserve(e.target);
+}), { threshold: .12 });
+$$(".rv").forEach(x => io.observe(x));
+
+/* scroll effects + cursor glow */
+function onScroll() {
+  $("#progress").style.transform = `scaleX(${scrollY / Math.max(1, document.body.scrollHeight - innerHeight)})`;
+  const r = $("#line").getBoundingClientRect();
+  $("#grow").style.transform = `scaleY(${Math.min(1, Math.max(0, (innerHeight * .7 - r.top) / r.height))})`;
+  let current = "";
+  $$("main section").forEach(s => { if (s.getBoundingClientRect().top < innerHeight * .4) current = s.id; });
+  $$(".links a").forEach(a => a.classList.toggle("on", a.hash === "#" + current));
+}
+addEventListener("scroll", onScroll, { passive: true }); onScroll();
+addEventListener("pointermove", e => { if (!still && e.pointerType === "mouse") $("#glow").style.transform = `translate(${e.clientX - 210}px,${e.clientY - 210}px)`; });
+
+/* neural network background */
+const cv = $("#net"), ctx = cv.getContext("2d");
+let W, H, dots = [], mouse = { x: -999, y: -999 }, visible = true, running = false;
+function size() {
+  const r = cv.getBoundingClientRect(), d = Math.min(2, devicePixelRatio || 1);
+  W = r.width; H = r.height; cv.width = W * d; cv.height = H * d; ctx.setTransform(d, 0, 0, d, 0, 0);
+  dots = Array.from({ length: Math.min(90, Math.round(W / 14)) }, (_, i) => ({ x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .6, vy: (Math.random() - .5) * .6, c: COLORS[i % 5] }));
+  paint();
+}
+function paint() {
+  ctx.clearRect(0, 0, W, H);
+  dots.forEach((a, i) => {
+    for (let j = i + 1; j < dots.length; j++) {
+      const b = dots[j], d = Math.hypot(a.x - b.x, a.y - b.y);
+      if (d < 120) { ctx.globalAlpha = (1 - d / 120) * .45; ctx.strokeStyle = a.c; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke(); }
+    }
+    const m = Math.hypot(a.x - mouse.x, a.y - mouse.y);
+    if (m < 170) { ctx.globalAlpha = 1 - m / 170; ctx.strokeStyle = "#fff"; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(mouse.x, mouse.y); ctx.stroke(); }
+    ctx.globalAlpha = .85; ctx.fillStyle = a.c; ctx.beginPath(); ctx.arc(a.x, a.y, 2.2, 0, 7); ctx.fill();
+  });
+  ctx.globalAlpha = 1;
+}
+function draw() {
+  if (running) return;
+  running = true;
+  requestAnimationFrame(function frame() {
+    if (still || !visible) { running = false; return; }
+    dots.forEach(a => { a.x += a.vx; a.y += a.vy; if (a.x < 0 || a.x > W) a.vx *= -1; if (a.y < 0 || a.y > H) a.vy *= -1; });
+    paint(); requestAnimationFrame(frame);
+  });
+}
+new IntersectionObserver(e => { visible = e[0].isIntersecting; if (visible) draw(); }).observe(cv);
+addEventListener("resize", size);
+$("#top").addEventListener("pointermove", e => { const r = cv.getBoundingClientRect(); mouse = { x: e.clientX - r.left, y: e.clientY - r.top }; });
+size(); applyMotion(); draw();
+
+/* confetti */
+function burst(x, y) {
+  if (still) return;
+  for (let i = 0; i < 50; i++) {
+    const b = el("i", "bit"); b.style.background = COLORS[i % 5]; document.body.append(b);
+    const a = Math.random() * Math.PI * 2, d = 80 + Math.random() * 200;
+    b.animate([{ transform: `translate(${x}px,${y}px)`, opacity: 1 }, { transform: `translate(${x + Math.cos(a) * d}px,${y + Math.sin(a) * d + 180}px) rotate(${Math.random() * 720}deg)`, opacity: 0 }], { duration: 1100 + Math.random() * 600, easing: "cubic-bezier(.15,.7,.5,1)" }).onfinish = () => b.remove();
+  }
+}
+
+/* Supabase */
+const api = (path, options = {}) => fetch(`${SUPABASE_URL}/rest/v1/${path}`, { ...options, headers: { apikey: SUPABASE_ANON_KEY, "Content-Type": "application/json", ...options.headers } });
+const insert = (table, row) => api(table, { method: "POST", headers: { Prefer: "return=minimal" }, body: JSON.stringify(row) });
+async function loadStats() {
+  try {
+    const res = await api(STATS + "?select=kind,total");
+    if (!res.ok) return;
+    const map = Object.fromEntries((await res.json()).map(r => [r.kind, r.total]));
+    $("#waves").textContent = map.wave ?? 0; $("#visits").textContent = map.visit ?? 0;
+  } catch {}
+}
+(async () => {
+  let seen = false; try { seen = sessionStorage.getItem("seen"); } catch {}
+  try { if (!seen && (await insert(EVENTS, { kind: "visit" })).ok) sessionStorage.setItem("seen", "1"); } catch {}
+  loadStats();
+})();
+$("#waveBtn").onclick = async e => {
+  const btn = e.currentTarget; btn.disabled = true;
+  burst(e.clientX || innerWidth / 2, e.clientY || innerHeight / 2);
+  try { if ((await insert(EVENTS, { kind: "wave" })).ok) await loadStats(); } catch {}
+  setTimeout(() => btn.disabled = false, 3000);
+};
+$("#form").onsubmit = async e => {
+  e.preventDefault();
+  const f = e.target, btn = $("button", f), out = $("#status"), data = Object.fromEntries(new FormData(f));
+  const say = (text, color) => { out.textContent = text; out.style.color = color; };
+  if (data.website) return;
+  const row = { name: data.name.trim(), email: data.email.trim(), message: data.message.trim() };
+  if (!row.name || !row.message || !/^\S+@\S+\.\S+$/.test(row.email)) return say("Please fill in your name, a valid email and a message.", "#fbbf24");
+  btn.disabled = true; say("Sending…", "#b9b6e3");
+  try {
+    const res = await insert(TABLE, row);
+    if (!res.ok) throw new Error(res.status);
+    f.reset(); say("Thank you! Your message arrived. 🎉", "#34d399");
+    const r = btn.getBoundingClientRect(); burst(r.left + r.width / 2, r.top);
+  } catch {
+    say("Could not send right now. Please email me directly instead.", "#f472b6");
+  } finally { btn.disabled = false; }
+};
+</script>
+</body>
+</html>
